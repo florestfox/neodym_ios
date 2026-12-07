@@ -1,0 +1,729 @@
+{
+  "@@locale": "en",
+  "appTitle": "Neodym",
+  "navHome": "Home",
+  "navLibrary": "Library",
+  "navPlaylists": "Playlists",
+  "navSettings": "Settings",
+  "backTooltip": "Back",
+  "close": "Close",
+  "cancel": "Cancel",
+  "create": "Create",
+  "remove": "Remove",
+  "open": "Open",
+  "copy": "Copy",
+  "libraryStatsSubtitle": "{songCount} songs • {hiResCount} Hi-Res/Lossless",
+  "@libraryStatsSubtitle": {
+    "placeholders": {
+      "songCount": {"type": "int"},
+      "hiResCount": {"type": "int"}
+    }
+  },
+  "liquidGlassEngineSubtitle": "Liquid Glass Hi-Res Engine",
+  "tooltipEqualizerDirect": "Equalizer & Direct Mode",
+  "tooltipThemeAppearance": "Theme & Appearance",
+  "tooltipRescanAudio": "Rescan Local Audio",
+  "smartListsHeading": "SMART LISTS",
+  "likedSongs": "Liked Songs",
+  "recentlyPlayed": "Recently Played",
+  "recentlyAdded": "Recently Added",
+  "mostPlayed": "Most Played",
+  "seeAll": "See All",
+  "shufflePlay": "Shuffle",
+  "songCountLabel": "{count} songs",
+  "@songCountLabel": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "trackCountLabel": "{count} tracks",
+  "@trackCountLabel": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "hiResVaultTitle": "Hi-Res & Lossless Vault",
+  "hiResVaultSubtitle": "{count} lossless tracks (FLAC/WAV/ALAC) • {status}",
+  "@hiResVaultSubtitle": {
+    "placeholders": {
+      "count": {"type": "int"},
+      "status": {"type": "String"}
+    }
+  },
+  "directBitPerfectOn": "Direct Bit-Perfect ON",
+  "tapToFilter": "Tap to filter",
+  "emptyLibraryTitle": "Your Audio Library Is Empty",
+  "emptyLibrarySubtitle": "Add FLAC, WAV, ALAC, MP3, or M4A files on your device and rescan.",
+  "searchHint": "Search songs, artists, albums, folders, or codec...",
+  "filterHiResLossless": "Hi-Res / Lossless",
+  "filterAll": "All",
+  "tabSongs": "Songs",
+  "tabAlbums": "Albums",
+  "tabFolders": "Folders",
+  "shuffleAll": "Shuffle All",
+  "noSongsFoundTitle": "No Songs Found",
+  "noHiResFoundSubtitle": "No Hi-Res / Lossless (FLAC, WAV, ALAC) files match the current filter.",
+  "noSongsFoundSubtitle": "Make sure your device has local audio files, then rescan.",
+  "noAlbumsTitle": "No Albums Yet",
+  "noAlbumsSubtitle": "Albums are automatically grouped from your local audio metadata.",
+  "noFoldersTitle": "No Audio Folders Yet",
+  "noFoldersSubtitle": "Local storage folders containing audio files will appear here.",
+  "folderHiResSuffix": " • {count} Hi-Res/Lossless",
+  "@folderHiResSuffix": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "createNewPlaylist": "Create New Playlist",
+  "createPlaylistSubtitle": "Unlimited • Supports drag-and-drop track ordering",
+  "smartListLabel": "Smart List",
+  "devicePlaylistLabel": "Device",
+  "dragAndDropLabel": "Drag & Drop",
+  "deletePlaylistTooltip": "Delete Playlist",
+  "categoryAlbum": "ALBUM",
+  "categoryFolder": "FOLDER",
+  "categorySmartList": "SMART LIST",
+  "categoryPlaylist": "PLAYLIST",
+  "smartCollectionAuto": "Smart Collection • Automatic",
+  "devicePlaylistFull": "Device Playlist",
+  "dragDropReorderHint": "Drag & drop ≡ icon to reorder tracks",
+  "playAll": "Play All",
+  "shuffle": "Shuffle",
+  "emptyCollectionHint": "No songs in this collection yet.\nAdd songs via the three-dot menu on any track.",
+  "removeFromPlaylistTooltip": "Remove from Playlist",
+  "collectionDefaultTitle": "Collection",
+  "permissionTitle": "Audio Library Access",
+  "permissionDescription": "Neodym needs audio/storage permission to scan local & Hi-Res files (FLAC, WAV, ALAC, MP3, M4A) across Songs, Albums, Folders, and Smart Lists.",
+  "openAppSettings": "Open App Settings",
+  "allowAudioAccess": "Allow Audio Access",
+  "recheckPermission": "Check Permission Again",
+  "scanningLibrary": "Scanning local audio & Hi-Res metadata...",
+  "audioAndStudioHeading": "AUDIO & STUDIO",
+  "hiResDirectOutputMode": "Hi-Res Direct Output Mode",
+  "hiResDirectActiveShort": "Active — EQ & DSP bypassed (Bit-Perfect)",
+  "hiResDirectInactiveShort": "Off — EQ & sound effects enabled",
+  "equalizerAndEffectsTitle": "Equalizer & Sound Effects",
+  "equalizerLockedSubtitle": "Locked (Hi-Res Direct Output active)",
+  "equalizerActiveSubtitle": "{preset} Preset • Bass, Reverb, Virtualizer",
+  "@equalizerActiveSubtitle": {
+    "placeholders": {
+      "preset": {"type": "String"}
+    }
+  },
+  "themeAndAppearanceTitle": "Theme & Appearance",
+  "displayAndPerformanceHeading": "DISPLAY & PERFORMANCE",
+  "highRefreshRateTitle": "High Refresh Rate (120fps)",
+  "ultraSmoothAnimations": "Ultra-smooth animations",
+  "powerSavingMode": "Power saving mode",
+  "languageHeading": "LANGUAGE / BAHASA",
+  "languageSettingTitle": "Language / Bahasa",
+  "languageEnglishOption": "English (Default)",
+  "languageIndonesianOption": "Bahasa Indonesia",
+  "languageUpdatedMessage": "Language switched to {language}",
+  "@languageUpdatedMessage": {
+    "placeholders": {
+      "language": {"type": "String"}
+    }
+  },
+  "appInfoHeading": "APPLICATION INFO",
+  "aboutNeodymTitle": "About Neodym",
+  "aboutCreatedByShort": "v{version} • Created by {creator}",
+  "@aboutCreatedByShort": {
+    "placeholders": {
+      "version": {"type": "String"},
+      "creator": {"type": "String"}
+    }
+  },
+  "liquidGlassPreview": "Liquid Glass Live Preview",
+  "colorModeHeading": "COLOR MODE",
+  "adaptiveAlbumGlowTitle": "Dynamic Thumbnail Color",
+  "adaptiveAlbumGlowSubtitle": "Automatically adapt interface accents & ambient glow to the song thumbnail",
+  "glassControlsHeading": "LIQUID GLASS CONTROLS",
+  "glassBlurIntensity": "Glass Blur Intensity",
+  "panelTransparency": "Panel Transparency",
+  "visualizerStyleHeading": "NOW PLAYING VISUALIZER STYLE",
+  "visualizerWaveDesc": "Fluid glowing neon waveforms",
+  "visualizerBarsDesc": "Futuristic frequency spectrum bars",
+  "visualizerPulseDesc": "Concentric pulsing energy rings",
+  "equalizerScreenTitle": "Equalizer & Hi-Res DSP",
+  "hiResDirectActiveDesc": "Bit-perfect active — Equalizer & DSP bypassed automatically",
+  "hiResDirectInactiveDesc": "Bypass all EQ & DSP to preserve 24-bit/192kHz signal purity",
+  "outputRouteLabel": "Output Route: {route}",
+  "@outputRouteLabel": {
+    "placeholders": {
+      "route": {"type": "String"}
+    }
+  },
+  "disableDirectToAdjustEq": "Disable Hi-Res Direct Output to adjust EQ & Effects",
+  "equalizerPresetsHeading": "EQUALIZER PRESETS",
+  "fiveBandGraphicEq": "5-Band Graphic EQ",
+  "soundAndSpatialEffects": "Sound & Spatial Effects",
+  "bassBoost": "Bass Boost",
+  "reverb": "Reverb",
+  "virtualizer": "Virtualizer",
+  "aboutTagline": "Cross-platform (Android & iOS) Liquid Glass music player featuring Hi-Res Lossless audio playback, Direct Output Mode, 5-Band Equalizer, and automatic Smart Lists.",
+  "hiResAudioEngineTitle": "Hi-Res Audio Engine",
+  "specPlaybackPipeline": "Playback Pipeline",
+  "specAudioResolution": "Audio Resolution",
+  "specAudioResolutionValue": "Up to 24-bit / 96kHz – 192kHz Lossless",
+  "specSupportedCodecs": "Supported Codecs",
+  "specOutputDevices": "Output Devices",
+  "specOutputDevicesValue": "External USB DAC, Hi-Res Bluetooth & Direct Bypass",
+  "developerCreditsHeading": "DEVELOPER CREDITS",
+  "createdBy": "Created by",
+  "discordCopiedMessage": "Discord username \"{username}\" copied to clipboard!",
+  "@discordCopiedMessage": {
+    "placeholders": {
+      "username": {"type": "String"}
+    }
+  },
+  "cannotOpenLinkMessage": "Unable to open link: {url}",
+  "@cannotOpenLinkMessage": {
+    "placeholders": {
+      "url": {"type": "String"}
+    }
+  },
+  "failedOpenLinkMessage": "Failed to open link: {url}",
+  "@failedOpenLinkMessage": {
+    "placeholders": {
+      "url": {"type": "String"}
+    }
+  },
+  "nowPlayingHeading": "NOW PLAYING",
+  "noTrackPlaying": "No track is currently playing",
+  "queueTooltip": "Play Queue",
+  "bitPerfectDirectChip": "BIT-PERFECT DIRECT",
+  "dspActiveChip": "DSP ACTIVE",
+  "addToLikedTooltip": "Save to Liked Songs",
+  "removeFromLikedTooltip": "Remove from Liked Songs",
+  "playNext": "Play Next",
+  "playNextSnack": "\"{title}\" will play next",
+  "@playNextSnack": {
+    "placeholders": {
+      "title": {"type": "String"}
+    }
+  },
+  "addToPlaylist": "Add to Playlist",
+  "addedToPlaylistSnack": "Added to \"{playlist}\"",
+  "@addedToPlaylistSnack": {
+    "placeholders": {
+      "playlist": {"type": "String"}
+    }
+  },
+  "alreadyInPlaylistSnack": "Song is already in \"{playlist}\"",
+  "@alreadyInPlaylistSnack": {
+    "placeholders": {
+      "playlist": {"type": "String"}
+    }
+  },
+  "newPlaylistDialogTitle": "New Playlist",
+  "newPlaylistHint": "Example: Late Night Hi-Res",
+  "playlistCreatedSnack": "Playlist \"{name}\" created",
+  "@playlistCreatedSnack": {
+    "placeholders": {
+      "name": {"type": "String"}
+    }
+  },
+  "upNextHeading": "UP NEXT",
+  "eqShort": "EQ",
+  "directShort": "Direct",
+  "playlistShort": "Playlist",
+  "queueShort": "Queue ({count})",
+  "@queueShort": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "previousTooltip": "Previous",
+  "nextTooltip": "Next",
+  "playTooltip": "Play",
+  "pauseTooltip": "Pause",
+  "shuffleTooltip": "Shuffle",
+  "repeatTooltip": "Repeat ({mode})",
+  "@repeatTooltip": {
+    "placeholders": {
+      "mode": {"type": "String"}
+    }
+  },
+  "supportDeveloperHeading": "SUPPORT DEVELOPER",
+  "supportDeveloperTitle": "Support Developer",
+  "supportDeveloperDescription": "Enjoying Neodym? Support Nanda_18 to keep the Hi-Res audio updates and new features coming!",
+  "supportViaSaweria": "Support via Saweria",
+  "copySaweriaLinkTooltip": "Copy Saweria link",
+  "saweriaLinkCopied": "Saweria link copied!",
+  "settingsCatAppearancePerf": "APPEARANCE & PERFORMANCE",
+  "settingsCatAudioHiRes": "AUDIO & HI-RES",
+  "settingsCatStorageCache": "STORAGE & CACHE",
+  "settingsCatAboutNeodym": "ABOUT NEODYM",
+  "glassBlurEffectTitle": "Glass Blur Effect",
+  "glassBlurEffectSubtitle": "Disable if animations feel heavy on your device",
+  "searchFilterAll": "All",
+  "searchFilterOnline": "Online",
+  "searchFilterLocal": "Local",
+  "searchOnlineHint": "Search songs, artists, or paste Spotify link...",
+  "searchOnlineAction": "Search",
+  "spotifyImportAction": "Import Spotify",
+  "searchingOnlineLabel": "Searching YouTube Music & Spotify...",
+  "resolvingStreamLabel": "Loading audio stream...",
+  "streamFailedSnack": "Unable to load online stream. Check your connection.",
+  "streamPreviewFallbackSnack": "Playing 30s audio preview (full stream busy).",
+  "spotifyImportedSnack": "Matched {count} tracks from Spotify",
+  "@spotifyImportedSnack": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "spotifyNotFoundSnack": "Could not read public Spotify link",
+  "moodRelax": "Relax",
+  "moodFeelGood": "Feel Good",
+  "moodEnergize": "Energize",
+  "moodCommute": "Commute",
+  "moodFocus": "Focus",
+  "continueListening": "Continue Listening",
+  "quickPicks": "Quick Picks",
+  "loadingMoodPicks": "Loading recommendations...",
+  "offlineDownloadsTitle": "Offline Downloads",
+  "downloadForOffline": "Download Offline",
+  "downloadedOffline": "Saved Offline",
+  "removeOfflineDownload": "Remove Offline File",
+  "downloadSuccessSnack": "Saved \"{title}\" for offline playback",
+  "@downloadSuccessSnack": {
+    "placeholders": {
+      "title": {"type": "String"}
+    }
+  },
+  "downloadFailedSnack": "Download failed. Please try again.",
+  "storageAndCacheTitle": "Storage & Cache",
+  "storageCacheSummary": "{cacheSize} cache • {offlineCount} offline",
+  "@storageCacheSummary": {
+    "placeholders": {
+      "cacheSize": {"type": "String"},
+      "offlineCount": {"type": "int"}
+    }
+  },
+  "enableAudioCacheTitle": "Enable Audio Cache",
+  "enableAudioCacheSubtitle": "Cache streamed songs locally for instant replay",
+  "maxAudioCacheLabel": "Max Audio Cache",
+  "maxImageCacheLabel": "Max Image Cache",
+  "currentUsageHeading": "CURRENT USAGE",
+  "audioCacheUsageLabel": "Audio Cache",
+  "imageCacheUsageLabel": "Image Cache",
+  "offlineDownloadsUsageLabel": "Offline Downloads",
+  "clearCacheButton": "Clear Cache",
+  "cacheClearedSnack": "Audio & image cache cleared",
+  "noOfflineDownloadsHint": "No offline songs yet.\nTap Download on any online track to save it here.",
+  "appVersionLabel": "Version {version}",
+  "@appVersionLabel": {
+    "placeholders": {
+      "version": {"type": "String"}
+    }
+  },
+  "badgeHiResLossless": "HI-RES LOSSLESS",
+  "badgeHqStream": "HQ STREAM",
+  "shortcutLyrics": "Lyrics",
+  "shortcutQueue": "Queue",
+  "shortcutShare": "Share",
+  "shortcutSleepTimer": "Sleep Timer",
+  "sleepTimerTitle": "Sleep Timer",
+  "sleepTimerMinutes": "{minutes} min",
+  "@sleepTimerMinutes": {
+    "placeholders": {
+      "minutes": {"type": "int"}
+    }
+  },
+  "sleepTimerActiveLabel": "Stops in {time}",
+  "@sleepTimerActiveLabel": {
+    "placeholders": {
+      "time": {"type": "String"}
+    }
+  },
+  "sleepTimerCancel": "Turn Off Timer",
+  "sleepTimerSetSnack": "Sleep timer set for {minutes} minutes",
+  "@sleepTimerSetSnack": {
+    "placeholders": {
+      "minutes": {"type": "int"}
+    }
+  },
+  "sleepTimerCancelledSnack": "Sleep timer turned off",
+  "lyricsNotFound": "No embedded lyrics found for this track.\nLocal MP3/FLAC files with embedded ID3/USLT lyrics will appear here automatically.",
+  "shareTrackCopiedSnack": "Track info copied to share!",
+  "songOptionsTooltip": "Track Options",
+  "actionStartRadio": "Start Radio",
+  "actionCopyLink": "Copy Link",
+  "actionShareSongCard": "Share Song Card",
+  "actionViewArtist": "View Artist",
+  "actionAddToLibrary": "Add to Library",
+  "actionSavedInLibrary": "In Your Library",
+  "actionPinToSpeedDial": "Pin to Speed Dial",
+  "actionUnpinSpeedDial": "Unpin from Speed Dial",
+  "actionDownload": "Download",
+  "actionLocalFileReady": "Stored Locally on Device",
+  "actionDetails": "Details",
+  "actionEqualizer": "Equalizer",
+  "actionSystemEqualizer": "System Equalizer",
+  "actionAdvanced": "Advanced",
+  "radioStartedSnack": "Radio started with {count} tracks",
+  "@radioStartedSnack": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "radioUnavailableSnack": "Could not build radio queue right now",
+  "linkCopiedSnack": "Track link copied!",
+  "pinnedSpeedDialSnack": "Pinned \"{title}\" to Speed Dial",
+  "@pinnedSpeedDialSnack": {
+    "placeholders": {
+      "title": {"type": "String"}
+    }
+  },
+  "unpinnedSpeedDialSnack": "Removed \"{title}\" from Speed Dial",
+  "@unpinnedSpeedDialSnack": {
+    "placeholders": {
+      "title": {"type": "String"}
+    }
+  },
+  "systemEqUnavailableSnack": "System Equalizer is not available on this device",
+  "speedDialHeading": "SPEED DIAL",
+  "trackDetailsTitle": "Track Details",
+  "detailCodec": "Codec",
+  "detailBitDepth": "Bit Depth",
+  "detailSampleRate": "Sample Rate",
+  "detailBitrate": "Bitrate",
+  "detailDuration": "Duration",
+  "detailSource": "Source / Path",
+  "advancedAudioTitle": "Advanced Audio",
+  "tempoLabel": "Tempo (Speed)",
+  "pitchLabel": "Pitch",
+  "resetDefaults": "Reset",
+  "shareCardSubtitle": "Listening on Neodym Hi-Res Audio",
+  "copyCardText": "Copy Share Card",
+  "lyricsSyncedBadge": "SYNCED",
+  "lyricsStaticBadge": "PLAIN",
+  "lyricsSourceLocalLrc": "Local .LRC",
+  "lyricsSourceCached": "Offline Cache",
+  "lyricsSourceLrclib": "LRCLIB",
+  "lyricsSourceEmbedded": "Embedded Tag",
+  "lyricsLoading": "Searching synced lyrics...",
+  "lyricsEmptyTitle": "No Lyrics Found",
+  "lyricsEmptySubtitle": "Place a matching .lrc file next to your audio file or connect to the internet to fetch synced lyrics automatically from LRCLIB.",
+  "lyricsRetryButton": "Search Again",
+  "lyricsTapToSeekHint": "Tap any line to jump",
+  "lyricsResyncButton": "Sync",
+  "shareLyricsButton": "Share Lyrics",
+  "shareLyricsCancel": "Cancel",
+  "shareLyricsPrompt": "Select 1–4 lyric lines ({count}/4)",
+  "@shareLyricsPrompt": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "shareLyricsMaxReachedSnack": "You can select up to 4 lyric lines",
+  "shareLyricsContinueButton": "Share Card ({count})",
+  "@shareLyricsContinueButton": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "settingsCatSocial": "SOCIAL & SYNC",
+  "listenTogetherTitle": "Listen Together",
+  "listenTogetherMenuSubtitle": "Listen with friends in real time",
+  "listenTogetherSubtitle": "Listen to music together with your friends in real time. Create a room to become a host, or join an existing room with a code.",
+  "ltStatusDisconnected": "Disconnected",
+  "ltStatusConnecting": "Connecting...",
+  "ltStatusConnected": "Connected",
+  "ltRoleHost": "Host",
+  "ltRoleGuest": "Guest",
+  "ltConnectButton": "Connect",
+  "ltCreateRoomButton": "Create Room",
+  "ltLeaveRoomButton": "Leave Room",
+  "ltSessionCodeHeading": "SESSION CODE",
+  "ltCopyCodeTooltip": "Copy session code",
+  "ltCodeCopiedSnack": "Session code {code} copied!",
+  "@ltCodeCopiedSnack": {
+    "placeholders": {
+      "code": {"type": "String"}
+    }
+  },
+  "ltPeersOnlineLabel": "{count} listening",
+  "@ltPeersOnlineLabel": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "ltPingLabel": "Ping {ms} ms",
+  "@ltPingLabel": {
+    "placeholders": {
+      "ms": {"type": "int"}
+    }
+  },
+  "ltIdentityCardTitle": "IDENTITY & SESSION",
+  "ltUsernameLabel": "Username",
+  "ltUsernameHint": "Enter your display name",
+  "ltSessionCodeLabel": "Session Code",
+  "ltSessionCodeHint": "6-character code (e.g. ND8K2X)",
+  "ltInvalidCodeSnack": "Enter a valid 6-character session code to join, or tap Create Room to host.",
+  "ltSuggestCurrentSongButton": "Suggest Current Song to Host",
+  "ltSongSuggestedSnack": "Sent song suggestion to host",
+  "ltSettingsCardTitle": "Settings",
+  "ltSettingsCardSubtitle": "Server URL, approvals, volume sync & logs",
+  "ltSettingsPageTitle": "Listen Together Settings",
+  "ltBlockedUsersTitle": "Blocked users",
+  "ltNoBlockedUsers": "No blocked users",
+  "ltUnblockButton": "Unblock",
+  "ltBlockUserAction": "Block",
+  "ltUserBlockedSnack": "Blocked {username}",
+  "@ltUserBlockedSnack": {
+    "placeholders": {
+      "username": {"type": "String"}
+    }
+  },
+  "ltUserUnblockedSnack": "Unblocked {username}",
+  "@ltUserUnblockedSnack": {
+    "placeholders": {
+      "username": {"type": "String"}
+    }
+  },
+  "ltServerUrlTitle": "Server URL",
+  "ltServerPresetCloud": "Default Cloud Relay (WebSocket)",
+  "ltServerPresetLocal": "Local Wi-Fi / Hotspot Direct",
+  "ltServerPresetCustom": "Custom WebSocket URL",
+  "ltServerCustomHint": "wss://your-sync-server.example/ws",
+  "ltAutoApproveJoinsTitle": "Auto-approve join requests",
+  "ltAutoApproveJoinsSubtitle": "Allow guests to enter without manual host prompt",
+  "ltAutoApproveSuggestionsTitle": "Auto-approve song suggestions",
+  "ltAutoApproveSuggestionsSubtitle": "Allow guests to add songs directly to host queue",
+  "ltSyncHostVolumeTitle": "Sync host volume",
+  "ltSyncHostVolumeSubtitle": "Match guest volume level to the host automatically",
+  "ltViewLogsTitle": "View logs",
+  "ltViewLogsSubtitle": "Connection history, ping status & sync messages",
+  "ltLogsPageTitle": "Sync Logs",
+  "ltCopyLogsButton": "Copy Logs",
+  "ltClearLogsButton": "Clear",
+  "ltLogsCopiedSnack": "Sync logs copied to clipboard",
+  "ltLogsEmpty": "No sync events recorded yet.",
+  "ltJoinRequestDialogTitle": "Join Request",
+  "ltJoinRequestDialogBody": "{username} wants to join your Listen Together room.",
+  "@ltJoinRequestDialogBody": {
+    "placeholders": {
+      "username": {"type": "String"}
+    }
+  },
+  "ltApproveButton": "Approve",
+  "ltRejectButton": "Decline",
+  "ltSongSuggestionDialogTitle": "Song Suggestion",
+  "ltSongSuggestionDialogBody": "{username} suggested \"{title}\" by {artist}.",
+  "@ltSongSuggestionDialogBody": {
+    "placeholders": {
+      "username": {"type": "String"},
+      "title": {"type": "String"},
+      "artist": {"type": "String"}
+    }
+  },
+  "ltWaitingHostApproval": "Waiting for host approval...",
+  "ltJoinRejectedSnack": "Join request was declined by host",
+  "ltConnectedParticipantsHeading": "PARTICIPANTS",
+  "ltLocalHostAddressHint": "Direct LAN URL: {url}",
+  "@ltLocalHostAddressHint": {
+    "placeholders": {
+      "url": {"type": "String"}
+    }
+  },
+  "uiStyleHeading": "UI STYLE",
+  "uiStyleLiquidGlass": "Liquid Glass",
+  "uiStyleLiquidGlassDesc": "Modern translucent glass gradients with soft luminous borders",
+  "uiStyleAmoled": "AMOLED Pure Black",
+  "uiStyleAmoledDesc": "Pitch-black #000000 backdrop with thin outlines to save OLED battery",
+  "uiStyleMaterialTonal": "Material Tonal",
+  "uiStyleMaterialTonalDesc": "Soft solid Material 3 tonal cards adapting to active album artwork",
+  "uiStyleMinimalist": "Clean Minimalist",
+  "uiStyleMinimalistDesc": "Flat, ultra-crisp contrast with the lightest possible GPU load",
+  "dynamicIslandTitle": "Dynamic Island Player",
+  "dynamicIslandSubtitle": "Show an interactive pill capsule at the top of the screen while music is playing",
+  "animatedArtworkTitle": "Animated Artwork / Canvas",
+  "animatedArtworkSubtitle": "Show subtle motion & ambient canvas loop on Now Playing cover (turn off to save battery)",
+  "languageSystemDefault": "System Default (Follow Device Language)",
+  "languageSystemSubtitle": "Automatically adapts to your phone language ({code})",
+  "@languageSystemSubtitle": {
+    "placeholders": {
+      "code": {"type": "String"}
+    }
+  },
+  "languageSearchHint": "Search world languages...",
+  "importPlaylistTitle": "Import Playlist",
+  "importPlaylistBannerTitle": "Bring playlists from Spotify",
+  "importPlaylistBannerSubtitle": "Paste a Spotify or Apple Music playlist/album link, and Neodym will build the same playlist in your Library.",
+  "importPlaylistUrlHint": "Paste Spotify or Apple Music playlist/album URL...",
+  "importPlaylistPasteButton": "Paste",
+  "importPlaylistStartButton": "Import to Library",
+  "importPlaylistMatchingProgress": "Matching {done} of {total}: {title}",
+  "@importPlaylistMatchingProgress": {
+    "placeholders": {
+      "done": {"type": "int"},
+      "total": {"type": "int"},
+      "title": {"type": "String"}
+    }
+  },
+  "importPlaylistSuccessSnack": "Imported \"{name}\" ({count} songs) to Library!",
+  "@importPlaylistSuccessSnack": {
+    "placeholders": {
+      "name": {"type": "String"},
+      "count": {"type": "int"}
+    }
+  },
+  "importPlaylistEmptySnack": "Could not read songs from that link. Make sure it is a public Spotify or Apple Music playlist/album URL.",
+  "spotifyTokenOptionalTitle": "Connect Spotify Session / OAuth Token (Optional)",
+  "spotifyTokenHint": "Optional Bearer token for larger Spotify playlists or Canvas metadata",
+  "playerAndAudioTitle": "Player & Audio",
+  "playerAndAudioSubtitle": "Quality, crossfade, silence skip, queue, alarms & playback",
+  "paSectionQualityEffects": "AUDIO QUALITY & EFFECTS",
+  "paAudioQualityTitle": "Audio Quality",
+  "paQualityAuto": "Auto",
+  "paQualityLow": "Low",
+  "paQualityNormal": "Normal",
+  "paQualityHigh": "High",
+  "paQualityHighestOpus": "Highest (Opus)",
+  "paCrossfadeTitle": "Crossfade",
+  "paCrossfadeSubtitle": "Smoothly blend between consecutive tracks ({seconds}s)",
+  "@paCrossfadeSubtitle": {
+    "placeholders": {
+      "seconds": {"type": "int"}
+    }
+  },
+  "paHistoryDurationTitle": "History Duration",
+  "paHistoryDurationSubtitle": "Minimum listen threshold before logging play history ({seconds}s)",
+  "@paHistoryDurationSubtitle": {
+    "placeholders": {
+      "seconds": {"type": "int"}
+    }
+  },
+  "paSkipSilenceTitle": "Skip Silence",
+  "paSkipSilenceSubtitle": "Automatically trim quiet gaps in audio playback",
+  "paInstantSkipSilenceTitle": "Instant Skip Silence",
+  "paInstantSkipSilenceSubtitle": "Jump immediately past silent passages without fade delay",
+  "paNormalizationTitle": "Audio Normalization",
+  "paNormalizationSubtitle": "Maintain consistent loudness across different albums",
+  "paLoudnessLevelTitle": "Loudness Level",
+  "paLoudnessQuiet": "Quiet (-18 dB)",
+  "paLoudnessBalanced": "Balanced (-14 dB)",
+  "paLoudnessLoud": "Loud (-11 dB)",
+  "paAudioOffloadTitle": "Enable Audio Offload",
+  "paAudioOffloadSubtitle": "Offload decoding to low-power audio DSP hardware when supported",
+  "paVarispeedTitle": "Enable Varispeed",
+  "paVarispeedSubtitle": "Allow independent tempo and pitch speed adjustments",
+  "paHardwareProcessingTitle": "Hardware Audio Processing",
+  "paHardwareProcessingSubtitle": "Use native device audio pipeline effects when available",
+  "paProgressiveSeekTitle": "Progressive Seek",
+  "paProgressiveSeekSubtitle": "Incrementally step forward/backward by +5 seconds per tap",
+  "paSectionSleepAlarm": "SLEEP TIMER & ALARM",
+  "paAutoSleepTimerTitle": "Auto Sleep Timer",
+  "paAutoSleepTimerSubtitle": "Start a {minutes}m sleep timer automatically during late sessions",
+  "@paAutoSleepTimerSubtitle": {
+    "placeholders": {
+      "minutes": {"type": "int"}
+    }
+  },
+  "paSleepRepeatTitle": "Repeat",
+  "paSleepRepeatSubtitle": "Re-arm sleep timer automatically for the next session",
+  "paStopAtEndTitle": "Stop at End of Current Song",
+  "paStopAtEndSubtitle": "Finish the active song before pausing when timer expires",
+  "paFadeOutTitle": "Fade Out",
+  "paFadeOutSubtitle": "Gradually lower volume before sleep timer pauses playback",
+  "paMusicAlarmTitle": "Music Alarm",
+  "paMusicAlarmSubtitle": "Schedule automatic playlist playback at chosen times",
+  "paAddAlarmButton": "Add Alarm",
+  "paNoAlarmsLabel": "No music alarms scheduled yet",
+  "paBatteryReminderTitle": "Disable Battery Optimization",
+  "paBatteryReminderSubtitle": "Allow Neodym to run unrestricted so scheduled music alarms fire reliably",
+  "paSectionQueue": "QUEUE",
+  "paPersistentQueueTitle": "Persistent Queue",
+  "paAutoLoadMoreTitle": "Auto-load More Songs",
+  "paAutoRadioQueueTitle": "Auto Radio Queue",
+  "paAutoplayTitle": "Autoplay",
+  "paDisableAutoLoadRepeatAllTitle": "Disable Auto-load in Repeat All",
+  "paAutoDownloadLikedTitle": "Auto-download When Liked",
+  "paEnableSimilarContentTitle": "Enable Similar Content",
+  "paPersistentShuffleTitle": "Persistent Shuffle",
+  "paRememberShuffleRepeatTitle": "Remember Shuffle & Repeat State",
+  "paShufflePlaylistFirstTitle": "Shuffle Playlist/Album First",
+  "paPreventDuplicatesTitle": "Prevent Duplicate Songs in Queue",
+  "paAutoSkipErrorTitle": "Auto-skip on Error",
+  "paSectionOthers": "OTHERS",
+  "paStopOnTaskRemovalTitle": "Stop Music on Task Removal",
+  "paPauseWhenMutedTitle": "Pause Music When Media Muted",
+  "paResumeBluetoothTitle": "Resume on Bluetooth Connect",
+  "paKeepScreenOnTitle": "Keep Screen On",
+  "paKeepScreenOnSubtitle": "Prevent the display from turning off while the music player is open",
+  "contentSettingsTitle": "Content",
+  "contentSettingsSubtitle": "Regional language & country, search filters & playlist rules",
+  "contentSectionRegional": "REGIONAL & DISCOVERY",
+  "contentLanguageTitle": "Default Content Language",
+  "contentCountryTitle": "Default Content Country",
+  "contentSystemDetected": "System Default ({value})",
+  "@contentSystemDetected": {
+    "placeholders": {
+      "value": {"type": "String"}
+    }
+  },
+  "contentSearchRegionHint": "Search language or country...",
+  "contentSectionFilters": "ONLINE SEARCH FILTERS",
+  "contentHideExplicitTitle": "Hide Explicit Content",
+  "contentHideMusicVideosTitle": "Hide Music Videos",
+  "contentHideShortsTitle": "Hide YouTube Shorts",
+  "contentSectionPlaylistArtist": "PLAYLIST & ARTIST",
+  "contentAddPositionTitle": "Add to Playlist Position",
+  "contentPositionTop": "Top of playlist",
+  "contentPositionBottom": "Bottom of playlist",
+  "contentShowArtistDescTitle": "Show Artist Description",
+  "backupAndRestoreTitle": "Backup & Restore",
+  "backupAndRestoreSubtitle": "Export or restore playlists, liked songs, history & settings",
+  "backupSummaryHeading": "LOCAL DATA SNAPSHOT",
+  "backupExportZipButton": "Export Backup (.zip)",
+  "backupExportJsonButton": "Export Backup (.json)",
+  "backupRestoreButton": "Restore from Backup (.zip / .json)",
+  "backupExportSuccessSnack": "Backup saved to: {path}",
+  "@backupExportSuccessSnack": {
+    "placeholders": {
+      "path": {"type": "String"}
+    }
+  },
+  "backupRestoreSuccessSnack": "Backup restored! ({playlists} playlists, {likes} liked songs)",
+  "@backupRestoreSuccessSnack": {
+    "placeholders": {
+      "playlists": {"type": "int"},
+      "likes": {"type": "int"}
+    }
+  },
+  "backupFailedSnack": "Backup/Restore action could not be completed",
+  "navSearch": "Search",
+  "moodAll": "All",
+  "searchTabOnline": "Online",
+  "searchTabDevice": "Device",
+  "searchOnlineIdleTitle": "Explore 5 Music Ecosystems",
+  "searchOnlineIdleSubtitle": "Search YT Music, Spotify, Apple Music, Deezer & SoundCloud — or paste a public link to stream 100% ad-free.",
+  "searchDeviceHint": "Filter songs stored on this device...",
+  "trendingNewReleases": "Trending & New Releases",
+  "offlineBannerText": "Offline Mode — Showing Device Music",
+  "tabPlaylists": "Playlists",
+  "tabOffline": "Downloaded",
+  "deviceSongsHeading": "On This Device",
+  "platformAll": "All",
+  "platformYtMusic": "YT Music",
+  "platformSpotify": "Spotify",
+  "platformAppleMusic": "Apple Music",
+  "platformDeezer": "Deezer",
+  "platformSoundCloud": "SoundCloud",
+  "shareCardImageButton": "Share PNG Card",
+  "shareCardThemeLabel": "Card Theme",
+  "shareCardWatermark": "Listening on Neodym",
+  "shareCardGeneratingLabel": "Rendering PNG...",
+  "radioStartedBasedOnSnack": "Radio started based on \"{title}\" ({count} songs)",
+  "@radioStartedBasedOnSnack": {
+    "placeholders": {
+      "title": {"type": "String"},
+      "count": {"type": "int"}
+    }
+  },
+  "overlayPermTitle": "Enable Dynamic Island on Home Screen",
+  "overlayPermBody": "Allow \"Display over other apps\" so Neodym's floating Dynamic Island capsule stays visible on your phone Home Screen while music plays.",
+  "overlayPermAllowButton": "Allow Overlay"
+}

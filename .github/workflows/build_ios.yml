@@ -1,0 +1,74 @@
+name: Build Neodym iOS (.ipa)
+
+on:
+  workflow_dispatch:
+    inputs:
+      build_mode:
+        description: "Mode build iOS (unsigned untuk AltStore/Sideloadly/TrollStore)"
+        required: true
+        default: "unsigned"
+        type: choice
+        options:
+          - unsigned
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  build_ios:
+    name: Build iOS Release IPA (macOS)
+    runs-on: macos-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter (stable)
+        uses: subosito/flutter-action@v2
+        with:
+          channel: "stable"
+          cache: true
+
+      - name: Print versions
+        run: |
+          flutter --version
+          xcodebuild -version
+          pod --version
+
+      - name: Install Dart & Flutter dependencies
+        run: flutter pub get
+
+      - name: Generate localizations & run analyzer
+        run: |
+          flutter gen-l10n
+          flutter analyze --no-pub
+
+      - name: Run unit tests
+        run: flutter test --no-pub
+
+      - name: Install iOS CocoaPods dependencies
+        working-directory: ios
+        run: pod install --repo-update
+
+      - name: Build iOS Release (No Codesign)
+        run: flutter build ios --release --no-codesign
+
+      - name: Package Runner.app into unsigned .ipa
+        id: package_ipa
+        run: |
+          APP_VERSION=$(grep '^version:' pubspec.yaml | awk '{print $2}' | cut -d'+' -f1)
+          IPA_NAME="Neodym_v${APP_VERSION}_iOS_unsigned.ipa"
+          mkdir -p build/ios/ipa/Payload
+          cp -R build/ios/iphoneos/Runner.app build/ios/ipa/Payload/
+          cd build/ios/ipa
+          zip -r -9 "${IPA_NAME}" Payload
+          ls -lh "${IPA_NAME}"
+          echo "ipa_name=${IPA_NAME}" >> "$GITHUB_OUTPUT"
+          echo "ipa_path=build/ios/ipa/${IPA_NAME}" >> "$GITHUB_OUTPUT"
+
+      - name: Upload iOS IPA Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: neodym-ios-ipa
+          path: ${{ steps.package_ipa.outputs.ipa_path }}
+          retention-days: 30
