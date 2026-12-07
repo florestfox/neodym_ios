@@ -36,7 +36,9 @@ jobs:
           pod --version
 
       - name: Install Dart & Flutter dependencies
-        run: flutter pub get
+        run: |
+          flutter precache --ios
+          flutter pub get
 
       - name: Generate localizations & run analyzer
         run: |
@@ -45,6 +47,9 @@ jobs:
 
       - name: Run unit tests
         run: flutter test --no-pub
+
+      - name: Generate iOS Xcode & SwiftPM config
+        run: flutter build ios --config-only --release --no-codesign
 
       - name: Install iOS CocoaPods dependencies
         working-directory: ios
